@@ -1,6 +1,6 @@
-# GXEON — provider bootstrap
-# API keys are entered by the authenticated LibreChat user and stored encrypted by LibreChat.
-# Do not place provider secrets in this file or commit them to Git.
+# GXEON — OpenRouter provider bootstrap
+# Users enter their own OpenRouter key in the authenticated LibreChat UI.
+# Never commit provider secrets to this repository.
 version: 1.3.19
 cache: true
 
@@ -12,7 +12,9 @@ endpoints:
       models:
         default:
           - "google/gemini-2.5-flash"
-        fetch: true
+        fetch: false
       titleConvo: true
       titleModel: "google/gemini-2.5-flash"
+      dropParams:
+        - "stop"
       modelDisplayLabel: "GXEON AI"
