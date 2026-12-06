@@ -15,6 +15,8 @@ endpoints:
         fetch: false
       titleConvo: true
       titleModel: "google/gemini-3.8-flash"
+      addParams:
+        max_tokens: 4096
       dropParams:
         - "stop"
       modelDisplayLabel: "GXEON AI"
